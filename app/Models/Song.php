@@ -6,5 +6,5 @@ use Illuminate\Database\Eloquent\Model;
 
 class Song extends Model
 {
-    protected $fillable = ['title', 'artist', 'audio_path'];
+    protected $fillable = ['title', 'artist', 'audio_path', 'cover_path'];
 }

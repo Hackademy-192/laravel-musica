@@ -13,6 +13,8 @@
             <div class="navbar-nav">
                 <a class="nav-link" href="{{ route('songs.index') }}">Le canzoni</a>
                 <a class="nav-link" href="{{ route('songs.create') }}">Carica canzone</a>
+                <a class="nav-link" href="{{ route('articles.index') }}">Articoli</a>
+                <a class="nav-link" href="{{ route('articles.create') }}">Scrivi articolo</a>
             </div>
         </div>
     </nav>

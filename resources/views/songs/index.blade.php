@@ -9,6 +9,11 @@
         @forelse ($songs as $song)
             <div class="col-md-4 mb-4">
                 <div class="card bg-secondary text-light h-100">
+                    @if ($song->cover_path)
+                        <img src="{{ asset('storage/' . $song->cover_path) }}" class="card-img-top" alt="{{ $song->title }}" style="height: 220px; object-fit: cover;">
+                    @else
+                        <img src="{{ asset('img/default-cover.svg') }}" class="card-img-top" alt="Copertina di default" style="height: 220px; object-fit: cover;">
+                    @endif
                     <div class="card-body">
                         <h5 class="card-title">{{ $song->title }}</h5>
                         <p class="card-text">{{ $song->artist }}</p>

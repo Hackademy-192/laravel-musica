@@ -29,6 +29,11 @@
             <input type="file" class="form-control" id="audio" name="audio">
         </div>
 
+        <div class="mb-3">
+            <label for="cover" class="form-label">Immagine di copertina (facoltativa)</label>
+            <input type="file" class="form-control" id="cover" name="cover">
+        </div>
+
         <button type="submit" class="btn btn-warning">Carica</button>
     </form>
 </x-layout>
